@@ -1,0 +1,19 @@
+integer x = 5;
+integer y = 10;
+integer z = x + y * 2;
+
+if (x < y) {
+    z = z + 1;
+} else {
+    z = z - 1;
+}
+
+for (i = 0; i < 10; i = i + 1) {
+    x = x + i;
+}
+
+class Counter {
+    method increment() {
+        x = x + 1;
+    }
+}

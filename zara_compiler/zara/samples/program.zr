@@ -1,0 +1,19 @@
+class Math {
+  method main {
+    integer x = 2;
+    float y = 3.5;
+    string s = "hello";
+    x = x + 5 * (2 + 3);
+    if (x > 10) {
+      integer z = x - 1;
+    } else {
+      x = x - 2;
+    }
+    for (x = 0; x < 5; x = x + 1) {
+      integer k = x * 2;
+    }
+    do {
+      x = x + 1;
+    } while (x < 3);
+  }
+}
